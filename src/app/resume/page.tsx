@@ -104,7 +104,7 @@ export default function ResumePage() {
             Professional Summary
           </h2>
           <p className="mt-2 text-sm text-[#141413]/90 leading-relaxed">
-            Senior Full-Stack Software Engineer with <strong>7+ years of experience</strong>{" "}
+            Senior Full-Stack Software Engineer with <strong>8 years of experience</strong>{" "}
             architecting and shipping production web platforms, multi-tenant SaaS products, and
             enterprise operational systems. Specialized in{" "}
             <strong>

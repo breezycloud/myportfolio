@@ -12,7 +12,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "Aminu Aliyu | Senior Full-Stack Software Engineer",
   description:
-    "Portfolio of Aminu Aliyu — Senior Full-Stack Software Engineer with 7+ years of experience in ASP.NET Core, Next.js, React, Vue 3, Blazor, Flutter, TypeScript, and PostgreSQL.",
+    "Portfolio of Aminu Aliyu — Senior Full-Stack Software Engineer with 8 years of experience in ASP.NET Core, Next.js, React, Vue 3, Blazor, Flutter, TypeScript, and PostgreSQL.",
   keywords: [
     "Aminu Aliyu",
     "Senior Full-Stack Software Engineer",

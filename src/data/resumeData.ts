@@ -49,7 +49,7 @@ export const RESUME_DATA = {
   heroPitch:
     "I architect and ship production web platforms, multi-tenant SaaS products, and enterprise operational systems. From idea to deployment, I turn complex domain challenges into simple, scalable, and resilient software.",
   aboutNarrative:
-    "Passionate about creating clean, efficient, and high-isolation architectures with great user experiences. With 7+ years of experience across fintech, fleet & logistics, civic-tech, and healthcare, I specialize in pairing robust .NET Core & PostgreSQL backends with modern Next.js, React, Vue 3, Blazor, and Flutter interfaces.",
+    "Passionate about creating clean, efficient, and high-isolation architectures with great user experiences. With 8 years of experience across fintech, fleet & logistics, civic-tech, and healthcare, I specialize in pairing robust .NET Core & PostgreSQL backends with modern Next.js, React, Vue 3, Blazor, and Flutter interfaces.",
   coreCompetencies: [
     {
       title: "Problem Solver",

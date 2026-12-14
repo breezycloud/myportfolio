@@ -4,7 +4,7 @@
 
 ## **PROFESSIONAL SUMMARY** 
 
-Senior Full-Stack Software Engineer with **7+ years of experience** architecting and shipping production web platforms, multi-tenant SaaS products, and enterprise operational systems. Specialized in **ASP.NET Core, Next.js, React, Vue 3, Blazor, Flutter, TypeScript, and PostgreSQL**, with deep expertise in scalable APIs, real-time telemetry/dashboards, event-driven workers, and offline-first PWAs. Proven track record of delivering business-critical software across **fintech, fleet & logistics, civic-tech, and healthcare** in remote and hybrid environments.
+Senior Full-Stack Software Engineer with **8 years of experience** architecting and shipping production web platforms, multi-tenant SaaS products, and enterprise operational systems. Specialized in **ASP.NET Core, Next.js, React, Vue 3, Blazor, Flutter, TypeScript, and PostgreSQL**, with deep expertise in scalable APIs, real-time telemetry/dashboards, event-driven workers, and offline-first PWAs. Proven track record of delivering business-critical software across **fintech, fleet & logistics, civic-tech, and healthcare** in remote and hybrid environments.
 
 ## **CORE COMPETENCIES (LEADERSHIP & STRATEGY)** 
 
